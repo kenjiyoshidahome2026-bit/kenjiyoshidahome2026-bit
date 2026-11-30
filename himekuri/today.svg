@@ -3,50 +3,50 @@
 		<circle r="25" fill="#a22" transform="translate(50,38)" style="display:none;"/>
 		<g fill="#444" dominant-baseline="middle" text-anchor="middle" font-family="Arial">
 			<text font-size="6" transform="translate(50,8)">
-				<tspan>November</tspan><tspan> </tspan><tspan>2026</tspan>
+				<tspan>December</tspan><tspan> </tspan><tspan>2026</tspan>
 			</text>
 			<g transform="translate(50,43)">
-				<text font-size="55" stroke="#fff" fill="black" transform="scale(0.8 1)" stroke-width="0.2" font-weight="700" dominant-baseline="middle">30</text>
+				<text font-size="55" stroke="#fff" fill="black" transform="scale(1.1 1)" stroke-width="0.2" font-weight="700" dominant-baseline="middle">1</text>
 			</g>
 			<text font-size="5" font-weight="700" transform="translate(50,68)">
 				<tspan fill="#a22"></tspan> <tspan></tspan>
 			</text>
-			<text font-size="8" font-weight="700"><tspan fill="black" x="10 10 10" y="10 18 26">月曜日</tspan></text>
-			<text font-size="4" fill="black" transform="translate(10,33)">MON</text>
+			<text font-size="8" font-weight="700"><tspan fill="black" x="10 10 10" y="10 18 26">火曜日</tspan></text>
+			<text font-size="4" fill="black" transform="translate(10,33)">TUE</text>
 			<text font-size="8" font-weight="700"><tspan x="90 90" y="10 18">令和</tspan></text>
 			<text transform="translate(90,28)" font-size="9" font-weight="700">8</text>
 			<text transform="translate(90,36)" font-size="8" font-weight="700">年</text>
-			<text transform="translate(90,46)" font-size="9" font-weight="700">11</text>
+			<text transform="translate(90,46)" font-size="9" font-weight="700">12</text>
 			<text transform="translate(90,54)" font-size="8" font-weight="700">月</text>
-			<text transform="translate(90,61)" font-size="4">霜月</text>
+			<text transform="translate(90,61)" font-size="4">師走</text>
 			<text transform="translate(77,70)" font-size="3">今日</text>
 			<g transform="translate(85,65) scale(0.1)"><svg viewBox="-51 -51 102 102">
 		<circle r="50" fill="#400"/>
-		<path d="M 0 -50 A 50 50 0 0 0 0 50 A 12.091242719343796 50 0 0 0 0 -50 Z" fill="#ff8"/>
+		<path d="M 0 -50 A 50 50 0 0 0 0 50 A 1.5736088682338087 50 0 0 0 0 -50 Z" fill="#ff8"/>
 		<circle r="50" fill="none" stroke="#000" stroke-width="1"/>
 	</svg></g>
-			<g transform="translate(35,60) scale(0.3)"><svg viewBox="0 0 100 70"><g dominant-baseline="middle"><text font-size="8" fill="red" x="12.5" y="12">日</text><text font-size="8" fill="black" x="25" y="12">月</text><text font-size="8" fill="black" x="37.5" y="12">火</text><text font-size="8" fill="black" x="50" y="12">水</text><text font-size="8" fill="black" x="62.5" y="12">木</text><text font-size="8" fill="black" x="75" y="12">金</text><text font-size="8" fill="blue" x="87.5" y="12">土</text><text font-size="8" x="12.5" y="22" fill="red">1</text><text font-size="8" x="25" y="22" fill="black">2</text><text font-size="8" x="37.5" y="22" fill="red" data-tip="11月3日&#10;文化の日">3</text><text font-size="8" x="50" y="22" fill="black">4</text><text font-size="8" x="62.5" y="22" fill="black">5</text><text font-size="8" x="75" y="22" fill="black">6</text><text font-size="8" x="87.5" y="22" fill="blue">7</text><text font-size="8" x="12.5" y="32" fill="red">8</text><text font-size="8" x="25" y="32" fill="black">9</text><text font-size="8" x="37.5" y="32" fill="black">10</text><text font-size="8" x="50" y="32" fill="black">11</text><text font-size="8" x="62.5" y="32" fill="black">12</text><text font-size="8" x="75" y="32" fill="black">13</text><text font-size="8" x="87.5" y="32" fill="blue">14</text><text font-size="8" x="12.5" y="42" fill="red">15</text><text font-size="8" x="25" y="42" fill="black">16</text><text font-size="8" x="37.5" y="42" fill="black">17</text><text font-size="8" x="50" y="42" fill="black">18</text><text font-size="8" x="62.5" y="42" fill="black">19</text><text font-size="8" x="75" y="42" fill="black">20</text><text font-size="8" x="87.5" y="42" fill="blue">21</text><text font-size="8" x="12.5" y="52" fill="red">22</text><text font-size="8" x="25" y="52" fill="red" data-tip="11月23日&#10;勤労感謝の日">23</text><text font-size="8" x="37.5" y="52" fill="black">24</text><text font-size="8" x="50" y="52" fill="black">25</text><text font-size="8" x="62.5" y="52" fill="black">26</text><text font-size="8" x="75" y="52" fill="black">27</text><text font-size="8" x="87.5" y="52" fill="blue">28</text><text font-size="8" x="12.5" y="62" fill="red">29</text><circle cx="25" cy="61.5" r="5" fill="#fee" stroke="#f40" stroke-width="0.5"/><rect x="20" y="56.5" width="10" height="10" fill="#ccc" stroke="#444" stroke-width="0.5"/><text font-size="8" x="25" y="62" fill="black">30</text></g></svg></g>
+			<g transform="translate(35,60) scale(0.3)"><svg viewBox="0 0 100 70"><g dominant-baseline="middle"><text font-size="8" fill="red" x="12.5" y="12">日</text><text font-size="8" fill="black" x="25" y="12">月</text><text font-size="8" fill="black" x="37.5" y="12">火</text><text font-size="8" fill="black" x="50" y="12">水</text><text font-size="8" fill="black" x="62.5" y="12">木</text><text font-size="8" fill="black" x="75" y="12">金</text><text font-size="8" fill="blue" x="87.5" y="12">土</text><circle cx="37.5" cy="21.5" r="5" fill="#fee" stroke="#f40" stroke-width="0.5"/><rect x="32.5" y="16.5" width="10" height="10" fill="#ccc" stroke="#444" stroke-width="0.5"/><text font-size="8" x="37.5" y="22" fill="black">1</text><text font-size="8" x="50" y="22" fill="black">2</text><text font-size="8" x="62.5" y="22" fill="black">3</text><text font-size="8" x="75" y="22" fill="black">4</text><text font-size="8" x="87.5" y="22" fill="blue">5</text><text font-size="8" x="12.5" y="32" fill="red">6</text><text font-size="8" x="25" y="32" fill="black">7</text><text font-size="8" x="37.5" y="32" fill="black">8</text><text font-size="8" x="50" y="32" fill="black">9</text><text font-size="8" x="62.5" y="32" fill="black">10</text><text font-size="8" x="75" y="32" fill="black">11</text><text font-size="8" x="87.5" y="32" fill="blue">12</text><text font-size="8" x="12.5" y="42" fill="red">13</text><text font-size="8" x="25" y="42" fill="black">14</text><text font-size="8" x="37.5" y="42" fill="black">15</text><text font-size="8" x="50" y="42" fill="black">16</text><text font-size="8" x="62.5" y="42" fill="black">17</text><text font-size="8" x="75" y="42" fill="black">18</text><text font-size="8" x="87.5" y="42" fill="blue">19</text><text font-size="8" x="12.5" y="52" fill="red">20</text><text font-size="8" x="25" y="52" fill="black">21</text><text font-size="8" x="37.5" y="52" fill="black">22</text><text font-size="8" x="50" y="52" fill="black">23</text><text font-size="8" x="62.5" y="52" fill="black">24</text><text font-size="8" x="75" y="52" fill="black">25</text><text font-size="8" x="87.5" y="52" fill="blue">26</text><text font-size="8" x="12.5" y="62" fill="red">27</text><text font-size="8" x="25" y="62" fill="black">28</text><text font-size="8" x="37.5" y="62" fill="black">29</text><text font-size="8" x="50" y="62" fill="black">30</text><text font-size="8" x="62.5" y="62" fill="black">31</text></g></svg></g>
 			<text font-size="4" transform="translate(7,40)"><tspan x="0 0" y="0 4">旧暦</tspan></text>
-			<text font-size="4" transform="translate(7,50)"><tspan x="0 0 0 0 0 0 0" dy="1 5 5 5 5">十月廿二日</tspan></text>
-			<text font-size="4" transform="translate(13,40)" data-tip="先勝&#10;「先んずれば即ち勝つ」万事に急ぐことが良いとされる。午前中は吉、午後二時より六時までは凶。"><tspan x="0 0" dy="0 4">先勝</tspan></text>
-			<text font-size="4" transform="translate(13,50)"><tspan x="0 0" dy="0 4">戊申</tspan></text>
-			<text font-size="4" transform="translate(13,60)"><tspan x="0 0 0 0" dy="0 4 4 4" data-tip="七赤金星&#10;【喜び・収穫】秋の収穫や喜び、金運を表す星。食事会やレジャーなど、楽しい時間を過ごすのに適しています。口は災いの元なので発言には注意。">七赤金星</tspan></text>
-			<text font-size="2.4" transform="translate(18,45)"><tspan x="0 0 0 0 0 0 0 0" dy="0 2.5 2.5 2.5 2.5 2.5 2.5 2.5">つちのえ・さる</tspan></text>
+			<text font-size="4" transform="translate(7,50)"><tspan x="0 0 0 0 0 0 0" dy="1 5 5 5 5">十月廿三日</tspan></text>
+			<text font-size="4" transform="translate(13,40)" data-tip="友引&#10;「凶事に友を引く」朝は吉、昼は凶、夕は大吉とされる。友が冥土に引き寄せると言われ、葬式は凶。"><tspan x="0 0" dy="0 4">友引</tspan></text>
+			<text font-size="4" transform="translate(13,50)"><tspan x="0 0" dy="0 4">己酉</tspan></text>
+			<text font-size="4" transform="translate(13,60)"><tspan x="0 0 0 0" dy="0 4 4 4" data-tip="六白金星&#10;【天・活動】天や太陽のように、活動的で完璧を求める星。目上の人からの引き立てや、大きな目標に向かって突き進むのに最適な日です。">六白金星</tspan></text>
+			<text font-size="2.4" transform="translate(18,45)"><tspan x="0 0 0 0 0 0 0 0" dy="0 2.5 2.5 2.5 2.5 2.5 2.5 2.5">つちのと・とり</tspan></text>
 			<text font-size="2.2" transform="translate(8,80)">十二直</text>
 			<text font-size="2.2" transform="translate(18,80)">二十八宿</text>
 			<text font-size="2.2" transform="translate(28,80)">二十七宿</text>
-			<text font-size="5" font-weight="700" transform="translate(8,86)" data-tip="十二直 納（おさん）&#10;物事を納め入れる日&#10;収穫・商品購入は吉。結婚・見合いは凶">納</text>
-			<text font-size="5" font-weight="700" transform="translate(18,86)" data-tip="二十八宿 畢（ひつ）&#10;おうし座ε(あめふり星)の宿に入る。&#10;祭祀・取引開始・普請開始・土地開拓・縁談に吉">畢</text>
-			<text font-size="5" font-weight="700" transform="translate(28,86)" data-tip="二十七宿 翼（よく）&#10;コップ座α(たすき星)の宿に入る。&#10;耕作始め・植え替え・種まきに吉。高所作業・結婚に凶">翼</text>
-			<text font-size="2.2" transform="translate(8,90)">おさん</text>
-			<text font-size="2.2" transform="translate(18,90)">ひつ</text>
-			<text font-size="2.2" transform="translate(28,90)">よく</text>
+			<text font-size="5" font-weight="700" transform="translate(8,86)" data-tip="十二直 開（ひらく）&#10;開き通じる日&#10;建築・移転・結婚等は吉。葬式は凶">開</text>
+			<text font-size="5" font-weight="700" transform="translate(18,86)" data-tip="二十八宿 觜（し）&#10;オリオン座λ(とろき星)の宿に入る。&#10;稽古始め・運搬始めに吉。造作・衣類着始めに凶">觜</text>
+			<text font-size="5" font-weight="700" transform="translate(28,86)" data-tip="二十七宿 軫（しん）&#10;からす座γ(みつかけ星)の宿に入る。&#10;地鎮祭・落成式・祭祀・祝い事に吉。衣類仕立てに凶">軫</text>
+			<text font-size="2.2" transform="translate(8,90)">ひらく</text>
+			<text font-size="2.2" transform="translate(18,90)">し</text>
+			<text font-size="2.2" transform="translate(28,90)">しん</text>
 			<text font-size="3" transform="translate(82,78)">
-				<tspan data-tip="小雪&#10;冷ゆるが故に雨も雪となりてくだるがゆへ也&#10;陽射しは弱まり、冷え込みが厳しくなる季節。木々の葉は落ち、平地にも初雪が舞い始める頃です。">小雪</tspan>9日目
+				<tspan data-tip="小雪&#10;冷ゆるが故に雨も雪となりてくだるがゆへ也&#10;陽射しは弱まり、冷え込みが厳しくなる季節。木々の葉は落ち、平地にも初雪が舞い始める頃です。">小雪</tspan>10日目
 				<tspan data-tip="七十二候 朔風払葉（さくふうはをはらふ）&#10;北風が葉を払いのける">[ 朔風払葉 ]</tspan></text>
-			<text font-size="3" transform="translate(82,83)"><tspan data-tip="大雪&#10;雪いよいよ降り重ねる折からなれば也&#10;朝夕には池や川に氷を見るようになります。大地の霜柱を踏むのもこの頃から。山々は雪の衣をまとって冬の姿となる頃です。">大雪</tspan>まであと7日</text>
-			<text font-size="3" transform="translate(82,88)">(太陽黄経 247.90°・正午)</text>
+			<text font-size="3" transform="translate(82,83)"><tspan data-tip="大雪&#10;雪いよいよ降り重ねる折からなれば也&#10;朝夕には池や川に氷を見るようになります。大地の霜柱を踏むのもこの頃から。山々は雪の衣をまとって冬の姿となる頃です。">大雪</tspan>まであと6日</text>
+			<text font-size="3" transform="translate(82,88)">(太陽黄経 248.92°・正午)</text>
 			<text font-size="3.2" font-weight="700" transform="translate(50,95)">
-				<tspan data-tip="受死日&#10;黒日ともいう。市販の暦では「●日」とも書かれる。最悪の大凶日とされ、この日は他の暦注は一切見る必要がない。この日に病を患えば必ず死ぬとまで言われる。病気見舞い、服薬、針灸、旅行が特に凶。ただ葬式だけは差し支えない。">受死日</tspan> <tspan data-tip="天一天上&#10;天一神が天上に帰りその祟りはなくなる期間。その代わりに日遊神が地上に降り家の中に留まるので、この期間は家の中を清潔にしなければ日遊神の祟りがあるとされている。">天一天上</tspan>
+				<tspan data-tip="十死日&#10;暦には「十し」と書かれる。受死日(黒日)の次に凶日とされ、全てのことに凶とされる。ただし、受死日と違い葬式も差し支えありとしている。">十死日</tspan> <tspan data-tip="一粒万倍日&#10;一粒の籾が万倍にも実る稲穂になるという意味である。何事を始めるにも良い日とされ、仕事始め、開店、種まき、お金を出すことに吉。但し、借金は苦労の種を蒔くので凶。">一粒万倍日</tspan>
 			</text>        </g>
 	</svg>
