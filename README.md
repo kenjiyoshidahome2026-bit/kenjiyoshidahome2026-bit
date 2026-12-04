@@ -23,7 +23,7 @@
 
 <br>
 
-<img align="right" width="240" src="himekuri/2026-12-04.svg" alt="Today's page of himekuri, a Japanese tear-off calendar">
+<img align="right" width="240" src="himekuri/2026-12-05.svg" alt="Today's page of himekuri, a Japanese tear-off calendar">
 
 ### The Ortho Earth family
 
